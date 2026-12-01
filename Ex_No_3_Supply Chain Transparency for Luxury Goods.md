@@ -1,3 +1,6 @@
+# NAME : PRIYADARSHINI K
+# REG NO : 212224100046
+# DATE : 01.12.2026
 # Aim:
 To develop a smart contract that tracks the supply chain of luxury goods, ensuring authenticity.
 # Algorithm:
@@ -51,18 +54,27 @@ contract LuxurySupplyChain {
 # Expected Output:
 A luxury good (e.g., a Rolex watch) is registered on-chain.
 
+<img width="1600" height="898" alt="WhatsApp Image 2026-11-30 at 11 20 08 PM" src="https://github.com/user-attachments/assets/bea20909-9f0c-4e83-849c-1a8cd4b341c9" />
+
+
 
 Ownership is transferred at every checkpoint.
+
+<img width="1600" height="895" alt="WhatsApp Image 2026-11-30 at 11 20 09 PM" src="https://github.com/user-attachments/assets/1aa2e8d1-76bb-4c5e-9f15-ab566c850ffe" />
+
 
 
 Buyers can check the authenticity before purchasing.
 
+<img width="1600" height="895" alt="WhatsApp Image 2026-11-30 at 11 20 09 PM" src="https://github.com/user-attachments/assets/ed0be650-7cbf-4a6d-a31d-5f8c55f0a1e2" />
+
+
 
 # High-Level Overview:
-Helps prevent counterfeit luxury goods.
 
+Helps prevent counterfeit luxury goods.
 
 Teaches real-world supply chain use cases.
 
 # RESULT : 
-
+Thus, the smart contract that tracks the supply chain of luxury goods is successfully implemented and the output is verified.
